@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+html, body {
+  height: auto;
+}
+
+body {
+  background: linear-gradient(350deg,rgba(13, 0, 18, 1) 62%, rgba(44, 15, 92, 1) 100%);
+  background-repeat: no-repeat;
+}
+
+/* HEADING STYLE */
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #ff4ecd,
+    #7c7cff,
+    #4ade80
+  );
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 6s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+/* HEADING STYLE ENDS */
+
+.color-shadow {
+  position: relative;
+  background: #111;
+  border-radius: 16px;
+  z-index: -1;
+}
+
+.color-shadow::after {
+  content: "";
+  position: absolute;
+  inset: -25px;
+  background: linear-gradient(
+    145deg,
+    #7c7cff,
+    #0d1829,
+    #0d1829,
+    #7c7cff,
+    #0d1829,
+    #0d1829,
+    #0d1829,
+    #7c7cff
+  );
+  background-size: 300% 300%;
+  filter: blur(45px);
+  opacity: 0.6;
+  z-index: -1;
+  animation: shadowShift 20s ease infinite;
+}
+
+@keyframes shadowShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
